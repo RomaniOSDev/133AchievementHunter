@@ -3,33 +3,103 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		302EEA7A2F92B26100C26616 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 302EEA6F2F92B26100C26616 /* Assets.xcassets */; };
+		302EEA7C2F92B26100C26616 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 302EEA732F92B26100C26616 /* LaunchScreen.storyboard */; };
+		302EEA7D2F92B26100C26616 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 302EEA752F92B26100C26616 /* Main.storyboard */; };
+		302EEA7E2F92B26100C26616 /* AchievementCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA3B2F92B26100C26616 /* AchievementCard.swift */; };
+		302EEA7F2F92B26100C26616 /* AchievementDetailCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA3C2F92B26100C26616 /* AchievementDetailCard.swift */; };
+		302EEA802F92B26100C26616 /* FilterChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA3D2F92B26100C26616 /* FilterChip.swift */; };
+		302EEA812F92B26100C26616 /* GameCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA3E2F92B26100C26616 /* GameCard.swift */; };
+		302EEA822F92B26100C26616 /* GoalCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA3F2F92B26100C26616 /* GoalCard.swift */; };
+		302EEA832F92B26100C26616 /* HomeCompletionRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA402F92B26100C26616 /* HomeCompletionRing.swift */; };
+		302EEA842F92B26100C26616 /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA412F92B26100C26616 /* StatCard.swift */; };
+		302EEA852F92B26100C26616 /* TagChipsRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA422F92B26100C26616 /* TagChipsRow.swift */; };
+		302EEA862F92B26100C26616 /* Color+Hunter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA442F92B26100C26616 /* Color+Hunter.swift */; };
+		302EEA872F92B26100C26616 /* HunterDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA452F92B26100C26616 /* HunterDesign.swift */; };
+		302EEA882F92B26100C26616 /* AchievementModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA472F92B26100C26616 /* AchievementModels.swift */; };
+		302EEA892F92B26100C26616 /* AppLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA482F92B26100C26616 /* AppLinks.swift */; };
+		302EEA8A2F92B26100C26616 /* ExportPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA492F92B26100C26616 /* ExportPayload.swift */; };
+		302EEA8B2F92B26100C26616 /* AchievementImageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA4B2F92B26100C26616 /* AchievementImageStore.swift */; };
+		302EEA8C2F92B26100C26616 /* DateFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA4C2F92B26100C26616 /* DateFormatting.swift */; };
+		302EEA8D2F92B26100C26616 /* JSONBackupDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA4D2F92B26100C26616 /* JSONBackupDocument.swift */; };
+		302EEA8E2F92B26100C26616 /* TagParsing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA4E2F92B26100C26616 /* TagParsing.swift */; };
+		302EEA8F2F92B26100C26616 /* AchievementHunterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA502F92B26100C26616 /* AchievementHunterViewModel.swift */; };
+		302EEA902F92B26100C26616 /* CompareGamesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA522F92B26100C26616 /* CompareGamesView.swift */; };
+		302EEA912F92B26100C26616 /* AchievementEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA552F92B26100C26616 /* AchievementEditorSheet.swift */; };
+		302EEA922F92B26100C26616 /* AddAchievementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA562F92B26100C26616 /* AddAchievementView.swift */; };
+		302EEA932F92B26100C26616 /* GameAchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA572F92B26100C26616 /* GameAchievementsView.swift */; };
+		302EEA942F92B26100C26616 /* AddGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA592F92B26100C26616 /* AddGameView.swift */; };
+		302EEA952F92B26100C26616 /* EditGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA5A2F92B26100C26616 /* EditGameView.swift */; };
+		302EEA962F92B26100C26616 /* GamesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA5B2F92B26100C26616 /* GamesView.swift */; };
+		302EEA972F92B26100C26616 /* AddGoalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA5D2F92B26100C26616 /* AddGoalView.swift */; };
+		302EEA982F92B26100C26616 /* GoalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA5E2F92B26100C26616 /* GoalsView.swift */; };
+		302EEA992F92B26100C26616 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA602F92B26100C26616 /* HomeView.swift */; };
+		302EEA9A2F92B26100C26616 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA622F92B26100C26616 /* OnboardingView.swift */; };
+		302EEA9B2F92B26100C26616 /* PlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA642F92B26100C26616 /* PlannerView.swift */; };
+		302EEA9C2F92B26100C26616 /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA662F92B26100C26616 /* EditProfileView.swift */; };
+		302EEA9D2F92B26100C26616 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA672F92B26100C26616 /* ProfileView.swift */; };
+		302EEA9E2F92B26100C26616 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA692F92B26100C26616 /* SettingsView.swift */; };
+		302EEA9F2F92B26100C26616 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA6B2F92B26100C26616 /* StatsView.swift */; };
+		302EEAA02F92B26100C26616 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA6E2F92B26100C26616 /* AppDelegate.swift */; };
+		302EEAA12F92B26100C26616 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA702F92B26100C26616 /* ContentView.swift */; };
+		302EEAA22F92B26100C26616 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA762F92B26100C26616 /* MainTabView.swift */; };
+		302EEAA32F92B26100C26616 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA772F92B26100C26616 /* SceneDelegate.swift */; };
+		302EEAA42F92B26100C26616 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302EEA782F92B26100C26616 /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		15E3A3AE760F8B724ACAFFFA /* Pods_133AchievementHunter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_133AchievementHunter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		208C26F9074063B6325673FE /* Pods-133AchievementHunter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-133AchievementHunter.release.xcconfig"; path = "Target Support Files/Pods-133AchievementHunter/Pods-133AchievementHunter.release.xcconfig"; sourceTree = "<group>"; };
+		302EEA3B2F92B26100C26616 /* AchievementCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementCard.swift; sourceTree = "<group>"; };
+		302EEA3C2F92B26100C26616 /* AchievementDetailCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementDetailCard.swift; sourceTree = "<group>"; };
+		302EEA3D2F92B26100C26616 /* FilterChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterChip.swift; sourceTree = "<group>"; };
+		302EEA3E2F92B26100C26616 /* GameCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCard.swift; sourceTree = "<group>"; };
+		302EEA3F2F92B26100C26616 /* GoalCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalCard.swift; sourceTree = "<group>"; };
+		302EEA402F92B26100C26616 /* HomeCompletionRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeCompletionRing.swift; sourceTree = "<group>"; };
+		302EEA412F92B26100C26616 /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCard.swift; sourceTree = "<group>"; };
+		302EEA422F92B26100C26616 /* TagChipsRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagChipsRow.swift; sourceTree = "<group>"; };
+		302EEA442F92B26100C26616 /* Color+Hunter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hunter.swift"; sourceTree = "<group>"; };
+		302EEA452F92B26100C26616 /* HunterDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HunterDesign.swift; sourceTree = "<group>"; };
+		302EEA472F92B26100C26616 /* AchievementModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementModels.swift; sourceTree = "<group>"; };
+		302EEA482F92B26100C26616 /* AppLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLinks.swift; sourceTree = "<group>"; };
+		302EEA492F92B26100C26616 /* ExportPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportPayload.swift; sourceTree = "<group>"; };
+		302EEA4B2F92B26100C26616 /* AchievementImageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementImageStore.swift; sourceTree = "<group>"; };
+		302EEA4C2F92B26100C26616 /* DateFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatting.swift; sourceTree = "<group>"; };
+		302EEA4D2F92B26100C26616 /* JSONBackupDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONBackupDocument.swift; sourceTree = "<group>"; };
+		302EEA4E2F92B26100C26616 /* TagParsing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagParsing.swift; sourceTree = "<group>"; };
+		302EEA502F92B26100C26616 /* AchievementHunterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementHunterViewModel.swift; sourceTree = "<group>"; };
+		302EEA522F92B26100C26616 /* CompareGamesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompareGamesView.swift; sourceTree = "<group>"; };
+		302EEA552F92B26100C26616 /* AchievementEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementEditorSheet.swift; sourceTree = "<group>"; };
+		302EEA562F92B26100C26616 /* AddAchievementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddAchievementView.swift; sourceTree = "<group>"; };
+		302EEA572F92B26100C26616 /* GameAchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameAchievementsView.swift; sourceTree = "<group>"; };
+		302EEA592F92B26100C26616 /* AddGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddGameView.swift; sourceTree = "<group>"; };
+		302EEA5A2F92B26100C26616 /* EditGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditGameView.swift; sourceTree = "<group>"; };
+		302EEA5B2F92B26100C26616 /* GamesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamesView.swift; sourceTree = "<group>"; };
+		302EEA5D2F92B26100C26616 /* AddGoalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddGoalView.swift; sourceTree = "<group>"; };
+		302EEA5E2F92B26100C26616 /* GoalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsView.swift; sourceTree = "<group>"; };
+		302EEA602F92B26100C26616 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		302EEA622F92B26100C26616 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		302EEA642F92B26100C26616 /* PlannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerView.swift; sourceTree = "<group>"; };
+		302EEA662F92B26100C26616 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
+		302EEA672F92B26100C26616 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		302EEA692F92B26100C26616 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		302EEA6B2F92B26100C26616 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		302EEA6E2F92B26100C26616 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		302EEA6F2F92B26100C26616 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		302EEA702F92B26100C26616 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		302EEA712F92B26100C26616 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		302EEA722F92B26100C26616 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		302EEA742F92B26100C26616 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		302EEA762F92B26100C26616 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		302EEA772F92B26100C26616 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		302EEA782F92B26100C26616 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		30CB35F52F8CF59900699281 /* 133AchievementHunter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 133AchievementHunter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F98F22F6279AC463ADE94F57 /* Pods-133AchievementHunter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-133AchievementHunter.debug.xcconfig"; path = "Target Support Files/Pods-133AchievementHunter/Pods-133AchievementHunter.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		30CB36072F8CF59A00699281 /* Exceptions for "133AchievementHunter" folder in "133AchievementHunter" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 30CB35F42F8CF59900699281 /* 133AchievementHunter */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		30CB35F72F8CF59900699281 /* 133AchievementHunter */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				30CB36072F8CF59A00699281 /* Exceptions for "133AchievementHunter" folder in "133AchievementHunter" target */,
-			);
-			path = 133AchievementHunter;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		30CB35F22F8CF59900699281 /* Frameworks */ = {
@@ -42,11 +112,207 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1B0B74BD6F4424279A0A93C9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				15E3A3AE760F8B724ACAFFFA /* Pods_133AchievementHunter.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		302EEA432F92B26100C26616 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA3B2F92B26100C26616 /* AchievementCard.swift */,
+				302EEA3C2F92B26100C26616 /* AchievementDetailCard.swift */,
+				302EEA3D2F92B26100C26616 /* FilterChip.swift */,
+				302EEA3E2F92B26100C26616 /* GameCard.swift */,
+				302EEA3F2F92B26100C26616 /* GoalCard.swift */,
+				302EEA402F92B26100C26616 /* HomeCompletionRing.swift */,
+				302EEA412F92B26100C26616 /* StatCard.swift */,
+				302EEA422F92B26100C26616 /* TagChipsRow.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		302EEA462F92B26100C26616 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA442F92B26100C26616 /* Color+Hunter.swift */,
+				302EEA452F92B26100C26616 /* HunterDesign.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		302EEA4A2F92B26100C26616 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA472F92B26100C26616 /* AchievementModels.swift */,
+				302EEA482F92B26100C26616 /* AppLinks.swift */,
+				302EEA492F92B26100C26616 /* ExportPayload.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		302EEA4F2F92B26100C26616 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA4B2F92B26100C26616 /* AchievementImageStore.swift */,
+				302EEA4C2F92B26100C26616 /* DateFormatting.swift */,
+				302EEA4D2F92B26100C26616 /* JSONBackupDocument.swift */,
+				302EEA4E2F92B26100C26616 /* TagParsing.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		302EEA512F92B26100C26616 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA502F92B26100C26616 /* AchievementHunterViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		302EEA532F92B26100C26616 /* Compare */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA522F92B26100C26616 /* CompareGamesView.swift */,
+			);
+			path = Compare;
+			sourceTree = "<group>";
+		};
+		302EEA542F92B26100C26616 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		302EEA582F92B26100C26616 /* GameAchievements */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA552F92B26100C26616 /* AchievementEditorSheet.swift */,
+				302EEA562F92B26100C26616 /* AddAchievementView.swift */,
+				302EEA572F92B26100C26616 /* GameAchievementsView.swift */,
+			);
+			path = GameAchievements;
+			sourceTree = "<group>";
+		};
+		302EEA5C2F92B26100C26616 /* Games */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA592F92B26100C26616 /* AddGameView.swift */,
+				302EEA5A2F92B26100C26616 /* EditGameView.swift */,
+				302EEA5B2F92B26100C26616 /* GamesView.swift */,
+			);
+			path = Games;
+			sourceTree = "<group>";
+		};
+		302EEA5F2F92B26100C26616 /* Goals */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA5D2F92B26100C26616 /* AddGoalView.swift */,
+				302EEA5E2F92B26100C26616 /* GoalsView.swift */,
+			);
+			path = Goals;
+			sourceTree = "<group>";
+		};
+		302EEA612F92B26100C26616 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA602F92B26100C26616 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		302EEA632F92B26100C26616 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA622F92B26100C26616 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		302EEA652F92B26100C26616 /* Planner */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA642F92B26100C26616 /* PlannerView.swift */,
+			);
+			path = Planner;
+			sourceTree = "<group>";
+		};
+		302EEA682F92B26100C26616 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA662F92B26100C26616 /* EditProfileView.swift */,
+				302EEA672F92B26100C26616 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		302EEA6A2F92B26100C26616 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA692F92B26100C26616 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		302EEA6C2F92B26100C26616 /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA6B2F92B26100C26616 /* StatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		302EEA6D2F92B26100C26616 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA532F92B26100C26616 /* Compare */,
+				302EEA542F92B26100C26616 /* Dashboard */,
+				302EEA582F92B26100C26616 /* GameAchievements */,
+				302EEA5C2F92B26100C26616 /* Games */,
+				302EEA5F2F92B26100C26616 /* Goals */,
+				302EEA612F92B26100C26616 /* Home */,
+				302EEA632F92B26100C26616 /* Onboarding */,
+				302EEA652F92B26100C26616 /* Planner */,
+				302EEA682F92B26100C26616 /* Profile */,
+				302EEA6A2F92B26100C26616 /* Settings */,
+				302EEA6C2F92B26100C26616 /* Stats */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		302EEA792F92B26100C26616 /* 133AchievementHunter */ = {
+			isa = PBXGroup;
+			children = (
+				302EEA432F92B26100C26616 /* Components */,
+				302EEA462F92B26100C26616 /* Extensions */,
+				302EEA4A2F92B26100C26616 /* Models */,
+				302EEA4F2F92B26100C26616 /* Utilities */,
+				302EEA512F92B26100C26616 /* ViewModels */,
+				302EEA6D2F92B26100C26616 /* Views */,
+				302EEA6E2F92B26100C26616 /* AppDelegate.swift */,
+				302EEA6F2F92B26100C26616 /* Assets.xcassets */,
+				302EEA702F92B26100C26616 /* ContentView.swift */,
+				302EEA712F92B26100C26616 /* Info.plist */,
+				302EEA732F92B26100C26616 /* LaunchScreen.storyboard */,
+				302EEA752F92B26100C26616 /* Main.storyboard */,
+				302EEA762F92B26100C26616 /* MainTabView.swift */,
+				302EEA772F92B26100C26616 /* SceneDelegate.swift */,
+				302EEA782F92B26100C26616 /* ViewController.swift */,
+			);
+			path = 133AchievementHunter;
+			sourceTree = "<group>";
+		};
 		30CB35EC2F8CF59900699281 = {
 			isa = PBXGroup;
 			children = (
-				30CB35F72F8CF59900699281 /* 133AchievementHunter */,
+				302EEA792F92B26100C26616 /* 133AchievementHunter */,
 				30CB35F62F8CF59900699281 /* Products */,
+				8F8E7DD0B9BA3237D89F3592 /* Pods */,
+				1B0B74BD6F4424279A0A93C9 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +324,15 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		8F8E7DD0B9BA3237D89F3592 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				F98F22F6279AC463ADE94F57 /* Pods-133AchievementHunter.debug.xcconfig */,
+				208C26F9074063B6325673FE /* Pods-133AchievementHunter.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +340,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 30CB36082F8CF59A00699281 /* Build configuration list for PBXNativeTarget "133AchievementHunter" */;
 			buildPhases = (
+				05A4EDDDFCF28157C5B81B44 /* [CP] Check Pods Manifest.lock */,
 				30CB35F12F8CF59900699281 /* Sources */,
 				30CB35F22F8CF59900699281 /* Frameworks */,
 				30CB35F32F8CF59900699281 /* Resources */,
@@ -73,12 +349,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				30CB35F72F8CF59900699281 /* 133AchievementHunter */,
-			);
 			name = 133AchievementHunter;
-			packageProductDependencies = (
-			);
 			productName = 133AchievementHunter;
 			productReference = 30CB35F52F8CF59900699281 /* 133AchievementHunter.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +370,7 @@
 				};
 			};
 			buildConfigurationList = 30CB35F02F8CF59900699281 /* Build configuration list for PBXProject "133AchievementHunter" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +378,6 @@
 				Base,
 			);
 			mainGroup = 30CB35EC2F8CF59900699281;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 30CB35F62F8CF59900699281 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +392,111 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				302EEA7A2F92B26100C26616 /* Assets.xcassets in Resources */,
+				302EEA7C2F92B26100C26616 /* LaunchScreen.storyboard in Resources */,
+				302EEA7D2F92B26100C26616 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		05A4EDDDFCF28157C5B81B44 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-133AchievementHunter-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		30CB35F12F8CF59900699281 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				302EEA7E2F92B26100C26616 /* AchievementCard.swift in Sources */,
+				302EEA7F2F92B26100C26616 /* AchievementDetailCard.swift in Sources */,
+				302EEA802F92B26100C26616 /* FilterChip.swift in Sources */,
+				302EEA812F92B26100C26616 /* GameCard.swift in Sources */,
+				302EEA822F92B26100C26616 /* GoalCard.swift in Sources */,
+				302EEA832F92B26100C26616 /* HomeCompletionRing.swift in Sources */,
+				302EEA842F92B26100C26616 /* StatCard.swift in Sources */,
+				302EEA852F92B26100C26616 /* TagChipsRow.swift in Sources */,
+				302EEA862F92B26100C26616 /* Color+Hunter.swift in Sources */,
+				302EEA872F92B26100C26616 /* HunterDesign.swift in Sources */,
+				302EEA882F92B26100C26616 /* AchievementModels.swift in Sources */,
+				302EEA892F92B26100C26616 /* AppLinks.swift in Sources */,
+				302EEA8A2F92B26100C26616 /* ExportPayload.swift in Sources */,
+				302EEA8B2F92B26100C26616 /* AchievementImageStore.swift in Sources */,
+				302EEA8C2F92B26100C26616 /* DateFormatting.swift in Sources */,
+				302EEA8D2F92B26100C26616 /* JSONBackupDocument.swift in Sources */,
+				302EEA8E2F92B26100C26616 /* TagParsing.swift in Sources */,
+				302EEA8F2F92B26100C26616 /* AchievementHunterViewModel.swift in Sources */,
+				302EEA902F92B26100C26616 /* CompareGamesView.swift in Sources */,
+				302EEA912F92B26100C26616 /* AchievementEditorSheet.swift in Sources */,
+				302EEA922F92B26100C26616 /* AddAchievementView.swift in Sources */,
+				302EEA932F92B26100C26616 /* GameAchievementsView.swift in Sources */,
+				302EEA942F92B26100C26616 /* AddGameView.swift in Sources */,
+				302EEA952F92B26100C26616 /* EditGameView.swift in Sources */,
+				302EEA962F92B26100C26616 /* GamesView.swift in Sources */,
+				302EEA972F92B26100C26616 /* AddGoalView.swift in Sources */,
+				302EEA982F92B26100C26616 /* GoalsView.swift in Sources */,
+				302EEA992F92B26100C26616 /* HomeView.swift in Sources */,
+				302EEA9A2F92B26100C26616 /* OnboardingView.swift in Sources */,
+				302EEA9B2F92B26100C26616 /* PlannerView.swift in Sources */,
+				302EEA9C2F92B26100C26616 /* EditProfileView.swift in Sources */,
+				302EEA9D2F92B26100C26616 /* ProfileView.swift in Sources */,
+				302EEA9E2F92B26100C26616 /* SettingsView.swift in Sources */,
+				302EEA9F2F92B26100C26616 /* StatsView.swift in Sources */,
+				302EEAA02F92B26100C26616 /* AppDelegate.swift in Sources */,
+				302EEAA12F92B26100C26616 /* ContentView.swift in Sources */,
+				302EEAA22F92B26100C26616 /* MainTabView.swift in Sources */,
+				302EEAA32F92B26100C26616 /* SceneDelegate.swift in Sources */,
+				302EEAA42F92B26100C26616 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		302EEA732F92B26100C26616 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				302EEA722F92B26100C26616 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		302EEA752F92B26100C26616 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				302EEA742F92B26100C26616 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		30CB36092F8CF59A00699281 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F98F22F6279AC463ADE94F57 /* Pods-133AchievementHunter.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +504,38 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 133AchievementHunter/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TrophyHunt;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Attach screenshots to achievements from your photo library.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-33AchievementHunter";
+				PRODUCT_BUNDLE_IDENTIFIER = com.rya.tr9ph2h8nt;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		30CB360A2F8CF59A00699281 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 208C26F9074063B6325673FE /* Pods-133AchievementHunter.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +543,32 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 133AchievementHunter/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TrophyHunt;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Attach screenshots to achievements from your photo library.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-33AchievementHunter";
+				PRODUCT_BUNDLE_IDENTIFIER = com.rya.tr9ph2h8nt;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
